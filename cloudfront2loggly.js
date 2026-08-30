@@ -40,7 +40,9 @@ var zlib = require('zlib'),
             'ssl-protocol',
             'ssl-cipher',
             'x-edge-response-result-type',
-            'cs-protocol-version'
+            'cs-protocol-version',
+            'fle-status',
+            'fle-encrypted-fields'
         ]
     },
     // Loggly credentials and tag name.
